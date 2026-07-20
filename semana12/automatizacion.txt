@@ -1,0 +1,7 @@
+Evento: Una causa alcanza la meta mínima de apoyos en la plataforma.
+
+Mensaje en Telegram:
+"¡Meta alcanzada! La causa comunitaria #14 ha recibido los apoyos necesarios. Se ha generado el documento PDF listo para la revisión."
+
+Información que no debe enviarse por seguridad:
+No se deben enviar nombres de las personas que apoyaron, números de cédula, correos electrónicos, teléfonos ni direcciones personales de ningún ciudadano para evitar riesgos de privacidad.

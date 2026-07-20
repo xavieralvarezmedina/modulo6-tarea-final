@@ -1,0 +1,11 @@
+Un ciudadano ingresa a la plataforma y registra una nueva causa o problemática de la comunidad.
+
+La causa se guarda en la base de datos y se muestra visible en la página principal para todos.
+
+Otros miembros de la comunidad ingresan, leen la propuesta y le dan clic al botón de apoyar.
+
+El sistema va sumando y contando cada uno de los apoyos recibidos de forma automática.
+
+Al alcanzar la meta de apoyos, el sistema genera un documento PDF formal con la petición estructurada.
+
+n8n detecta el documento y envía una notificación automática por Telegram informando que la petición está lista para ser presentada.

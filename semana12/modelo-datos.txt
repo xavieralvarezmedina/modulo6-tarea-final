@@ -1,0 +1,29 @@
+Entidad: Causa
+
+Campos principales:
+
+id
+
+titulo
+
+descripcion
+
+fecha
+
+Propósito:
+Sirve para almacenar y organizar todas las problemáticas o propuestas de cambio que los ciudadanos registran de forma pública en la plataforma.
+
+Entidad: Apoyo
+
+Campos principales:
+
+id
+
+causa_id
+
+nombre
+
+fecha
+
+Propósito:
+Sirve para registrar la firma o respaldo digital que cada ciudadano le da a una causa específica, permitiendo contar los apoyos acumulados.
